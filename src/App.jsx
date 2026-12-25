@@ -94,7 +94,7 @@ const projects = [
     number: '02', name: 'LetLearnTogether', type: 'COLLABORATIVE UNIVERSITY PROJECT',
     desc: 'A collaborative learning platform. My contribution focuses on database design and implementation, including MySQL tables, relationships, queries, ERD, and documentation.',
     stack: 'MySQL · MySQL Workbench · Database Design', status: 'In Progress', icon: '↗',
-    link: 'https://letlearntogether.com'
+    link: 'https://letlearntogetther.com'
   },
   {
     number: '03', name: 'Operating System Audit Report', type: 'INDIVIDUAL TECHNICAL REPORT',
