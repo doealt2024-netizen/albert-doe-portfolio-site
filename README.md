@@ -30,3 +30,4 @@ This project is prepared for static hosting. GitHub Pages can host the public fr
 - Mobile navigation
 - Demo contact form (opens the user's email client; not a secure server submission)
 - Admin dashboard, AI assistant, live analytics, bookings and newsletter are planned backend features, not yet connected.
+Updated project picture.
