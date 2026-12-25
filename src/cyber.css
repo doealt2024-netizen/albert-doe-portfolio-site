@@ -39,4 +39,6 @@
 @media(prefers-reduced-motion:reduce){.site *,.site *::after{animation:none!important;transition:none!important}}
 .site main p, .site main li {
   font-size: 19px;
+}.site .contact-form {
+  padding: 20px;
 }
