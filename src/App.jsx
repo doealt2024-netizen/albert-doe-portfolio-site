@@ -1,6 +1,5 @@
 import Globe from './Globe.jsx'
 import Services from './Services.jsx'
-import Uploads from './Uploads.jsx'
 import { useState, useEffect } from 'react'
 const hero = `${import.meta.env.BASE_URL}hero.jpg`
 const about = `${import.meta.env.BASE_URL}about.jpg`
@@ -205,7 +204,7 @@ export default function App() {
 
         <section id="projects" className="section section-wrap">
           <SectionHeading title={t.projectsTitle} subtitle={t.projectsSub}/>
-          <div className="project-list">{projects.map((p) => <article className="project-card" key={p.number}><div className="project-number">{p.number}</div><div className="project-content"><span className="eyebrow">{p.type}</span><h3>{p.name}</h3><p>{p.desc}</p><div className="tag-list">{p.stack.split(' · ').map(x => <span key={x}>{x}</span>)}</div><details><summary>Case study</summary><dl><dt>Problem</dt><dd>[Add: the need this addressed]</dd><dt>Approach</dt><dd>[Add: key decisions and your role]</dd><dt>Outcome</dt><dd>[Add: verified result or lesson learned]</dd></dl></details></div><div className="project-side"><span className={`status ${p.status === 'Completed' ? 'done' : ''}`}>{p.status}</span>{p.link ? <a href={p.link} target="_blank" rel="noreferrer" className="round-link" aria-label={`Visit ${p.name}`}><ArrowUpRight/></a> : null}</div></article>)}</div>
+          <div className="project-list">{projects.map((p) => <article className="project-card" key={p.number}><div className="project-number">{p.number}</div><div className="project-content"><span className="eyebrow">{p.type}</span><h3>{p.name}</h3><p>{p.desc}</p><div className="tag-list">{p.stack.split(' · ').map(x => <span key={x}>{x}</span>)}</div></div><div className="project-side"><span className={`status ${p.status === 'Completed' ? 'done' : ''}`}>{p.status}</span>{p.link ? <a href={p.link} target="_blank" rel="noreferrer" className="round-link" aria-label={`Visit ${p.name}`}><ArrowUpRight/></a> : null}</div></article>)}</div>
         </section>
 
         <section id="journey" className="section section-wrap section-tint">
@@ -217,8 +216,6 @@ export default function App() {
           <SectionHeading eyebrow="GALLERY" title="At work and in design."/>
           <div className="gallery">{[[desk,'At a desk with a printer'],[lab,'In a computer lab'],[f1,'Fellowship celebration flyer'],[f2,'Memorial flyer'],[f3,'Graduation programme poster'],[f4,'Graduation congratulations flyer'],[f5,'Savings club invitation']].map(([src, alt]) => <figure className="shot" key={alt}><img src={src} alt={alt} loading="lazy"/><figcaption>{alt}</figcaption></figure>)}</div>
         </section>
-
-        <Uploads/>
 
         <section id="services" className="section section-wrap">
           <SectionHeading title={t.servicesTitle} subtitle={t.servicesSub}/>
@@ -232,18 +229,7 @@ export default function App() {
             <article className="research-card"><BookOpen/><span className="eyebrow">COMPLETED TECHNICAL REPORT</span><h3>Operating System Audit of a Lab Machine</h3><p>An individual technical audit covering system profile, processes, memory, file systems, security checks, and virtualization.</p><span className="status done">Completed · 2026</span></article>
             <article className="research-card"><Database/><span className="eyebrow">SURVEY PROJECT</span><h3>Mobile Money Fraud Survey</h3><p>A user questionnaire developed to explore experiences and perspectives relating to mobile money fraud, with responses organized for analysis.</p><span className="status">Research activity</span></article>
             <article className="research-card"><h3>Rising Phoenix Scholars</h3><p>Founder of an academic research initiative at William V.S. Tubman University that brings students together for research, academic writing and publication.</p></article>
-            <article className="research-card"><h3>Publications</h3><p>[Placeholder: no publications listed yet. Add title, venue, year and link.]</p></article>
           </div>
-        </section>
-
-        <section className="section section-wrap">
-          <SectionHeading title="Built through trust and collaboration." subtitle="A dedicated testimonials area will be added as verified recommendations are received and approved."/>
-          <div className="testimonial-placeholder"><Award size={28}/><p>Recommendations from lecturers, clients, colleagues, and professional collaborators will appear here with their permission.</p></div>
-        </section>
-
-        <section className="section section-wrap blog-preview">
-          <div><span className="eyebrow">08 / IDEAS & PERSPECTIVES</span><h2>Blog & Insights</h2><p>Notes on software development, technology, research, entrepreneurship, and lessons from building practical solutions.</p></div>
-          <span className="coming-soon">ARTICLES COMING SOON</span>
         </section>
 
         <section id="cv" className="section section-wrap"><div className="cv-box"><div><h2>Curriculum vitae</h2><p>Education, experience, skills, research and training (PDF).</p></div><a className="button" href={`${import.meta.env.BASE_URL}Albert-Doe-CV.pdf`} download>Download CV</a></div></section>
